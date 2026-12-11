@@ -1,6 +1,6 @@
-Python Data Analysis Project
+# Python Data Analysis Project
 
-Project Overview
+## Project Overview
 This project focuses on analyzing two different datasets using Python. The datasets selected are:
 
 1. Hospital Dataset
@@ -8,7 +8,7 @@ This project focuses on analyzing two different datasets using Python. The datas
 
 The main objective is to perform data analysis, data preprocessing, exploratory data analysis, and data visualization using Python libraries.
 
-Technologies Used
+## Technologies Used
 - Python
 - NumPy
 - Pandas
@@ -16,15 +16,15 @@ Technologies Used
 - Seaborn
 - Jupyter Notebook
 
- Datasets
+## Datasets
 
-1. Hospital Dataset
+### 1. Hospital Dataset
 The Hospital dataset is used to perform data analysis and explore the available hospital-related information.
 
-2. Sports Tournament Dataset
+### 2. Sports Tournament Dataset
 The Sports Tournament dataset is used to analyze sports match information, team performance, scores, and match results.
 
- Tasks Performed
+## Tasks Performed
 
 The following operations are performed on both datasets:
 
